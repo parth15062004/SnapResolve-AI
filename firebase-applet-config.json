@@ -1,0 +1,10 @@
+{
+  "projectId": "decisive-oven-lwjkk",
+  "appId": "1:306900865780:web:7d6d01a57d89d7a10d04a1",
+  "apiKey": "REPLACE_WITH_FIREBASE_API_KEY",
+  "authDomain": "decisive-oven-lwjkk.firebaseapp.com",
+  "firestoreDatabaseId": "ai-studio-84a5dac3-c889-4541-acfd-8bb1a8b42fa8",
+  "storageBucket": "decisive-oven-lwjkk.firebasestorage.app",
+  "messagingSenderId": "306900865780",
+  "measurementId": ""
+}

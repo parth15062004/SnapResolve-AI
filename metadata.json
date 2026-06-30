@@ -1,0 +1,6 @@
+{
+  "name": "SnapResolve AI",
+  "description": "An AI-powered civic issue triage system utilizing Gemini 1.5 Flash to automatically categorize and severity-rate local infrastructure reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
